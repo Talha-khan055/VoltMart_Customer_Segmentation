@@ -54,3 +54,46 @@ The K-Means model successfully divided 500 customers into four segments:
 
 ## Conclusion
 Customer segmentation helps VoltMart understand different customer groups and plan targeted marketing campaigns, improve retention, and encourage repeat purchases.
+
+## Streamlit Dashboard
+
+**Live Dashboard:** https://voltmartcustomersegmentation-dvrhevsrcmechxzuungiqb.streamlit.app/
+
+### Run Locally
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/Talha-khan055/VoltMart_Customer_Segmentation.git
+   ```
+
+2. Open the project folder:
+   ```bash
+   cd VoltMart_Customer_Segmentation
+   ```
+
+3. Install dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+4. Run the Streamlit dashboard:
+   ```bash
+   streamlit run app.py
+   ```
+
+### Deploy on Streamlit Community Cloud
+
+1. Visit https://share.streamlit.io/
+2. Sign in with GitHub.
+3. Select the `VoltMart_Customer_Segmentation` repository.
+4. Select the `main` branch.
+5. Set the main file path to `app.py`.
+6. Click Deploy.
+7. Open the public dashboard URL.
+
+### Dashboard Features
+
+- RFM score heatmap.
+- Customer segment distribution pie chart.
+- Interactive segment filtering.
+- Filtered customer records.
