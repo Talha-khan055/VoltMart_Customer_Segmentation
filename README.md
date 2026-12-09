@@ -97,3 +97,11 @@ Customer segmentation helps VoltMart understand different customer groups and pl
 - Customer segment distribution pie chart.
 - Interactive segment filtering.
 - Filtered customer records.
+
+## Demo Video
+
+Watch the dashboard walkthrough: [dashboard_demo.mp4](dashboard_demo.mp4)
+
+## Live Dashboard
+
+https://voltmartcustomersegmentation-dvrhevsrcmechxzuungiqb.streamlit.app/
